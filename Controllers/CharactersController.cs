@@ -17,11 +17,13 @@ namespace ProjetoDBZ.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> CreateCharacter(Character character)
+        public async Task<IActionResult> CreateCharacter([FromBody] Character character)
         {
+            // if (!ModelState.IsValid) return BadRequest(ModelState); não precisa pois o model state é valido por padrão
+
             _appDbContext.Characters.Add(character);
             await _appDbContext.SaveChangesAsync();
-            return CreatedAtAction(nameof(CreateCharacter), new { id = character.Id }, character);
+            return CreatedAtAction(nameof(GetCharacter), new { id = character.Id }, character);
         }
 
         [HttpGet]
