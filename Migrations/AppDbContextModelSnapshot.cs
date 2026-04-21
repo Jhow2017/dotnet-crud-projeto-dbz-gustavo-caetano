@@ -37,7 +37,7 @@ namespace ProjetoDBZ.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("DBZ");
+                    b.ToTable("DBZ", (string)null);
                 });
 #pragma warning restore 612, 618
         }

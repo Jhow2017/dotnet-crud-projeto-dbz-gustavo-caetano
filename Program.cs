@@ -10,8 +10,11 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 var connectionString = builder.Configuration.GetConnectionString("AppDbConnectionString");
+var mySqlVersionString = builder.Configuration["Database:MySqlVersion"] ?? "8.0.36";
+var serverVersion = new MySqlServerVersion(new Version(mySqlVersionString));
+
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
+    options.UseMySql(connectionString, serverVersion));
 
 var app = builder.Build();
 
