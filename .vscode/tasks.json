@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/ProjetoDBZ.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "run-https",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "run",
+        "--launch-profile",
+        "https",
+        "--project",
+        "${workspaceFolder}/ProjetoDBZ.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

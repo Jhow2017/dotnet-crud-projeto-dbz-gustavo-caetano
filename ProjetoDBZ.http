@@ -1,0 +1,4 @@
+@ProjetoDBZ_https = https://localhost:7070
+
+GET {{ProjetoDBZ_https}}/weatherforecast/
+Accept: application/json
