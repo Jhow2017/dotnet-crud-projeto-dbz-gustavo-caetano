@@ -1,0 +1,72 @@
+# ============================================
+# .NET / C#
+# ============================================
+
+# Saída de build (regerada a cada dotnet build)
+bin/
+obj/
+
+# Pacotes NuGet em cache
+*.nupkg
+*.snupkg
+packages/
+
+# Arquivos de usuário/IDE do Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# ============================================
+# Logs e arquivos temporários
+# ============================================
+*.log
+*.tmp
+*.bak
+*.cache
+
+# ============================================
+# Dependências e build artifacts gerais
+# ============================================
+node_modules/
+dist/
+build/
+
+# ============================================
+# Arquivos de sistema operacional
+# ============================================
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+
+# ============================================
+# Segredos e variáveis de ambiente
+# ============================================
+.env
+.env.local
+*.pfx
+*.key
+secrets.json
+
+# ============================================
+# NÃO ignorar (comentado para documentar)
+# ============================================
+# .vscode/              -> compartilhamos launch.json, tasks.json e settings.json
+# Migrations/           -> código do histórico do banco, deve ir ao Git
+# appsettings.json      -> configuração base do projeto
+# appsettings.*.json    -> configurações por ambiente (Dev/Prod/etc.)
