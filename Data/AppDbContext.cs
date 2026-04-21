@@ -7,6 +7,6 @@ namespace ProjetoDBZ.Data
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        public DbSet<Personagem> DBZ { get; set; } = null!;
+        public DbSet<Character> Characters { get; set; } = null!;
     }
 }
