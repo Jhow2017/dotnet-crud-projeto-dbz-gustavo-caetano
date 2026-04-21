@@ -1,6 +1,5 @@
-
 using Microsoft.EntityFrameworkCore;
-using ProjetoDBZ.models;
+using ProjetoDBZ.Models;
 
 namespace ProjetoDBZ.Data
 {
@@ -8,7 +7,6 @@ namespace ProjetoDBZ.Data
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        public DbSet<Personagem> DBZ { get; set; }
-
+        public DbSet<Personagem> DBZ { get; set; } = null!;
     }
 }

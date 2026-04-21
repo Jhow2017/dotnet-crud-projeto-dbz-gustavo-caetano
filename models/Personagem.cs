@@ -1,5 +1,5 @@
 
-namespace ProjetoDBZ.models
+namespace ProjetoDBZ.Models
 {
     public class Personagem
     {

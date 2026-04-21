@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yiQOFQlRRvM=",
+  "dgSpecHash": "KhdaFTcdpIQ=",
   "success": true,
-  "projectFilePath": "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
+  "projectFilePath": "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\jhong\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\jhong\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",

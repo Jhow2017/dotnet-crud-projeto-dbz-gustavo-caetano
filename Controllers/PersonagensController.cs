@@ -5,11 +5,11 @@ namespace ProjetoDBZ.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class PersonsagensController : ControllerBase
+    public class PersonagensController : ControllerBase
     {
         private readonly AppDbContext _appDbContext;
 
-        public PersonsagensController(AppDbContext appDbContext)
+        public PersonagensController(AppDbContext appDbContext)
         {
             _appDbContext = appDbContext;
         }

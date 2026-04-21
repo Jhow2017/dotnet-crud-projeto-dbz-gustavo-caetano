@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj": {}
+    "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj": {}
   },
   "projects": {
-    "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj": {
+    "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
+        "projectUniqueName": "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
         "projectName": "ProjetoDBZ",
-        "projectPath": "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
+        "projectPath": "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\ProjetoDBZ.csproj",
         "packagesPath": "C:\\Users\\jhong\\.nuget\\packages\\",
-        "outputPath": "d:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\obj\\",
+        "outputPath": "D:\\Dev\\Estudos\\backend\\dotnet-crud-projeto-dbz-gustavo-caetano\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jhong\\AppData\\Roaming\\NuGet\\NuGet.Config"
