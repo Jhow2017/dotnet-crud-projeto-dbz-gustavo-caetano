@@ -35,8 +35,22 @@ namespace ProjetoDBZ.Controllers
         public async Task<ActionResult<Personagem>> GetPersonagem(Guid id)
         {
             var personagem = await _appDbContext.DBZ.FindAsync(id);
-            return personagem != null ? Ok(personagem) : NotFound();
+            return personagem != null ? Ok(personagem) : NotFound("Personagem não encontrado");
         }
 
+        [HttpPut("{id}")]
+        public async Task<IActionResult> UpdatePersonagem(Guid id, [FromBody] Personagem personagem)
+        {
+            var personagemToUpdate = await _appDbContext.DBZ.FindAsync(id);
+            if (personagemToUpdate == null)
+            {
+                return NotFound("Personagem não encontrado");
+            }
+
+            personagem.Id = id;
+            _appDbContext.Entry(personagemToUpdate).CurrentValues.SetValues(personagem);
+            await _appDbContext.SaveChangesAsync();
+            return StatusCode(200, personagemToUpdate);
+        }
     }
 }
